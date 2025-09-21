@@ -1,0 +1,133 @@
+/* --- General Body and Layout --- */
+h2{
+  margin-top: 10px;
+  margin-bottom: 10px;
+  margin-left: 45%;
+}
+a{
+   margin-top: 10px;
+  margin-bottom: 10px;
+  margin-left: 45%;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f4f7f6;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Ensures the page takes up the full screen height */
+}
+
+/* --- Header Styling (Consistent) --- */
+header {
+  background: linear-gradient(90deg, #2c3e50, #4ca1af);
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+header .logo {
+  font-size: 1.8em;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  color: #ffdd59;
+}
+
+
+/* --- Main Dashboard Content --- */
+.dashboard-container {
+  width: 90%;
+  max-width: 1000px; /* Max width for the content */
+  margin: 40px auto; /* Centers the container horizontally with space on top/bottom */
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  flex-grow: 1; /* This makes the container expand, pushing the footer down */
+}
+
+.dashboard-container h2 {
+  font-size: 1.8em;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+/* --- Table Styling --- */
+table {
+  width: 100%;
+  border-collapse: collapse; /* Removes space between borders */
+  margin-bottom: 25px;
+}
+
+th, td {
+  padding: 12px 15px;
+  border: 1px solid #e1e1e1;
+  text-align: left;
+}
+
+th {
+  background-color: #4ca1af; /* Header background */
+  color: #ffffff;
+  font-weight: bold;
+}
+
+tr:nth-of-type(even) {
+  background-color: #f9f9f9; /* Zebra-striping for readability */
+}
+
+tr:hover {
+  background-color: #f1f1f1; /* Hover effect for rows */
+}
+
+/* --- Button Styling --- */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #4CAF50;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: #45a049;
+}
+
+
+/* --- Footer --- */
+footer {
+  background: linear-gradient(90deg, #2c3e50, #4ca1af);
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  width: 100%;
+  position: fixed;
+  bottom: 0;
+}
